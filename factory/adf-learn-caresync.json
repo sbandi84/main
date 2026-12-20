@@ -1,0 +1,16 @@
+{
+	"name": "adf-learn-caresync",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "0f909818-b454-4bfc-a818-b7a41fc4b7d7",
+		"tenantId": "3043d3fc-56e1-47f7-99f0-989e7da54f02"
+	}
+}
